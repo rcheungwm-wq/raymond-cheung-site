@@ -8053,5 +8053,74 @@
         "answer": "Look for an adviser with demonstrated experience at board level, not just at the sustainability reporting or project management level. Check whether they have specific knowledge of Singapore's regulatory context, including SGX sustainability reporting rules, MAS ENRM guidelines, and the transition to ISSB disclosure standards. Ask for references from Singapore boards they have advised, not just companies they have helped prepare sustainability reports. Independence from financial product sales is also important: some ESG advisers are attached to firms with products to sell, which creates a conflict of interest in advisory work."
       }
     ]
+  },
+  {
+    "id": "49",
+    "title": "What the Cyber Trust Mark Requires of Boards — Not Just IT",
+    "summary": "Singapore's Cyber Trust Mark Level 5 is mandatory for critical information infrastructure owners from 2026. For boards, it is not an IT certification exercise. It is a governance accountability framework — and the board's role in it is specific, non-delegable, and examinable by the CSA.",
+    "category": "Governance",
+    "readingTime": "6 min read",
+    "date": "November 2026",
+    "status": "published",
+    "slug": "cyber-trust-mark-level-5-board-oversight",
+    "keywords": [
+      "Cyber Trust Mark board Singapore",
+      "CSA Cyber Trust Mark Level 5 governance",
+      "Singapore board cyber certification"
+    ],
+    "relatedSlugs": [
+      "cyber-risk-governance-singapore-boards",
+      "director-liability-cyber-incident-singapore",
+      "mas-regulatory-advisor-singapore"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "The Cyber Security Agency of Singapore's Cyber Trust Mark, introduced under the Cybersecurity Act 2024, establishes five certification levels for organisations managing critical information infrastructure or handling sensitive data at scale. Level 5 — the highest tier — is mandatory for CII owners operating in sectors including financial services, healthcare, and energy. For boards of those organisations, the mark is not simply a stamp that IT receives after a successful audit. The board's governance role in the certification is specific, documented, and subject to review."
+      },
+      {
+        "type": "paragraph",
+        "text": "What the certification requires at the board level, in substance, is this: a board-approved cyber resilience framework with stated risk tolerance; a tested escalation protocol; evidence of annual board engagement with the organisation's cyber posture; and a named board-level owner for cyber governance accountability. These requirements are set out in the certification criteria and are assessed during the certification review — not simply attested to by management."
+      },
+      {
+        "type": "heading",
+        "text": "Why certification fails at board level"
+      },
+      {
+        "type": "paragraph",
+        "text": "In organisations that have attempted Cyber Trust Mark Level 5 certification without adequate board preparation, the most common failure point is not technical. It is governance documentation. The certification assessor will ask for evidence of the board's cyber governance role — meeting minutes where cyber risk tolerance was discussed, a copy of the escalation framework approved by the board, evidence that the annual board-level cyber review occurred. If those documents do not exist, the certification cannot be awarded at Level 5 regardless of how strong the technical controls are."
+      },
+      {
+        "type": "pullquote",
+        "text": "A technically excellent cyber programme under a board that has never discussed cyber risk tolerance is not a Level 5 organisation. It is an organisation waiting for its certification to fail."
+      },
+      {
+        "type": "heading",
+        "text": "What boards of CII organisations need to do now"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Review whether the board's Terms of Reference include cyber risk oversight as a named board responsibility — the CSA's updated Code of Practice requires this explicitly",
+          "Ensure the board has formally approved a cyber resilience framework that includes a plain-language risk tolerance statement, not just a technical risk register",
+          "Commission a board-level briefing from management or an external adviser that is specifically designed to inform board-level governance — not a CISO technical update, but a governance-layer conversation about resilience adequacy and decision thresholds",
+          "Confirm that the board's annual calendar includes a dedicated cyber governance review, that the review has occurred, and that it is minuted in a way that would satisfy a certification assessor"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For boards of financial institutions regulated by MAS, the Technology Risk Management guideline requirements overlap significantly with the Cyber Trust Mark Level 5 governance criteria. Aligning these two sets of requirements in a single board governance framework — rather than treating them as separate compliance exercises — is both more efficient and more likely to produce genuine governance rather than parallel documentation."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the Cyber Trust Mark Level 5 in Singapore?",
+        "answer": "The Cyber Trust Mark is a certification scheme administered by the Cyber Security Agency of Singapore under the Cybersecurity Act 2024. Level 5, the highest tier, is mandatory for critical information infrastructure owners. It certifies an organisation's overall cyber resilience posture, including governance, technical controls, and incident response capability."
+      },
+      {
+        "question": "What does the Cyber Trust Mark require of a Singapore board?",
+        "answer": "Level 5 certification requires evidence of board-level cyber governance — specifically a board-approved cyber resilience framework with stated risk tolerance, a tested escalation protocol, annual board engagement with the organisation's cyber posture, and a named board-level accountability owner. These are governance requirements, not technical ones, and are assessed during the certification review."
+      }
+    ]
   }
 ]
