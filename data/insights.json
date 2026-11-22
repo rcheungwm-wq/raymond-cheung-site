@@ -8122,5 +8122,78 @@
         "answer": "Level 5 certification requires evidence of board-level cyber governance — specifically a board-approved cyber resilience framework with stated risk tolerance, a tested escalation protocol, annual board engagement with the organisation's cyber posture, and a named board-level accountability owner. These are governance requirements, not technical ones, and are assessed during the certification review."
       }
     ]
+  },
+  {
+    "id": "50",
+    "title": "What a Singapore Family Office Investment Committee Should Actually Look Like",
+    "summary": "Most Singapore family office investment committees are either a one-person decision-making unit or an advisory group with no real authority. The governance gap between those two states is where most family office investment mistakes happen — and it is fixable without significant cost or complexity.",
+    "category": "Governance",
+    "readingTime": "6 min read",
+    "date": "November 2026",
+    "status": "published",
+    "slug": "family-office-investment-committee-governance-singapore",
+    "keywords": [
+      "family office investment committee Singapore",
+      "SFO investment governance Singapore",
+      "family office IC Singapore"
+    ],
+    "relatedSlugs": [
+      "single-family-office-governance-singapore",
+      "independent-board-director-singapore",
+      "risk-appetite-decisions"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "When I work with Singapore family offices on governance design, the investment committee is almost always the most underbuilt component. The founding principal often makes investment decisions informally, with an investment manager providing recommendations but no formal challenge mechanism. The investment committee, if it exists on paper, may meet infrequently, have no defined authority, and produce no binding record of its decisions. This is not a niche problem. It is the standard state for a significant proportion of Singapore SFOs."
+      },
+      {
+        "type": "paragraph",
+        "text": "The consequence is predictable: investment decisions are made quickly when the principal is engaged and deferred indefinitely when they are not. Risk concentration builds without a formal review mechanism to surface it. And when the family needs to make decisions across generations — or when the founding principal becomes incapacitated — the investment committee that was never properly built is suddenly the governance gap that cannot be closed in time."
+      },
+      {
+        "type": "heading",
+        "text": "What authority the IC actually needs"
+      },
+      {
+        "type": "paragraph",
+        "text": "An investment committee that cannot say no is not a governance body. It is an advisory panel. The first question to settle in building a Singapore SFO investment committee is not who sits on it — it is what decisions require IC approval, as opposed to being within the investment manager's discretionary authority or the principal's individual authority."
+      },
+      {
+        "type": "paragraph",
+        "text": "A well-designed authority matrix for a Singapore SFO investment committee typically distinguishes between: investment decisions within the approved asset allocation and within defined concentration limits (investment manager discretion, with IC review at the next meeting); investment decisions that breach concentration limits or enter new asset classes (IC approval required, with a quorum that includes at least one independent member); and decisions to change the investment policy statement itself, the risk tolerance, or the target asset allocation (IC approval, with family principal confirmation)."
+      },
+      {
+        "type": "pullquote",
+        "text": "An IC that only reviews what has already been done is not governing investment decisions. It is auditing them."
+      },
+      {
+        "type": "heading",
+        "text": "Membership and quorum"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Three to five members is the right size for most Singapore SFOs — large enough to provide genuine diversity of view, small enough for decisions to be made efficiently",
+          "At least one independent member who is not a family member and has no ongoing advisory or product relationship with the family — their role is to challenge, not ratify",
+          "The investment manager attends as a non-voting participant — their job is to present and defend recommendations, not to vote on them",
+          "Quorum should require the independent member's presence for decisions above a defined threshold — otherwise the independence has no structural meaning"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The meeting cadence I recommend for most Singapore SFOs is quarterly formal meetings, with the ability to convene on 48 hours notice for decisions that fall outside the investment manager's discretionary authority. Between formal meetings, the independent member should receive monthly portfolio updates and have a standing right to request an extraordinary meeting if they observe something that requires committee attention. That standing right is the mechanism by which the independent member can actually be independent — not just independent on paper."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Singapore single family office need a formal investment committee?",
+        "answer": "MAS's SFO class exemption does not require a formal investment committee. However, for any family office managing significant assets across generations or multiple family branches, an investment committee with defined authority and an independent member is a governance best practice that protects both the assets and the family relationships. It is particularly important for decisions outside routine rebalancing."
+      },
+      {
+        "question": "Who should be on a Singapore family office investment committee?",
+        "answer": "Best practice for a Singapore SFO investment committee is three to five members including at least one independent member with no product or advisory relationship with the family. The investment manager attends as a non-voting participant. Family members may serve as voting members, but quorum rules should ensure that significant decisions cannot be made without the independent member present."
+      }
+    ]
   }
 ]
