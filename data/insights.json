@@ -8195,5 +8195,74 @@
         "answer": "Best practice for a Singapore SFO investment committee is three to five members including at least one independent member with no product or advisory relationship with the family. The investment manager attends as a non-voting participant. Family members may serve as voting members, but quorum rules should ensure that significant decisions cannot be made without the independent member present."
       }
     ]
+  },
+  {
+    "id": "51",
+    "title": "The Actuarial Talent Shortage Is a Board Risk — Singapore Insurers Are Not Treating It That Way",
+    "summary": "Singapore's actuarial talent pool is under structural pressure from MAS regulatory demand, regional expansion, and a constrained fellowship pipeline. For insurance boards, this is not an HR problem. It is a risk to the organisation's regulatory capacity, capital modelling reliability, and product governance — and it needs to be in the board's risk register.",
+    "category": "Actuarial",
+    "readingTime": "6 min read",
+    "date": "November 2026",
+    "status": "published",
+    "slug": "actuarial-talent-shortage-singapore-boards",
+    "keywords": [
+      "actuarial talent shortage Singapore",
+      "Singapore actuary insurance board risk",
+      "qualified actuary shortage Singapore insurer"
+    ],
+    "relatedSlugs": [
+      "mas-regulatory-advisor-singapore",
+      "board-risk-committee-singapore",
+      "mas-notice-126-insurance-boards"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Singapore's insurance industry is in a structural actuarial talent squeeze. The demand side has expanded significantly — MAS's Own Risk and Solvency Assessment requirements, the extended use of internal models for capital under RBC2, climate stress testing, IFRS 17 implementation, and a growing number of digital and embedded insurance products each require qualified actuarial input. The supply side has not kept pace. The fellowship pipeline — the number of candidates progressing through the Institute and Faculty of Actuaries or the Society of Actuaries to fellowship qualification in Singapore — has not expanded at the rate regulatory demand requires."
+      },
+      {
+        "type": "paragraph",
+        "text": "What this means in practice, for the boards of Singapore-licensed insurers, is that the actuarial function is increasingly a constrained resource. Boards are approving ORSA reports, capital plans, and product pricing submissions that depend on actuarial sign-off — but they are not asking whether the actuarial capacity behind those sign-offs is adequate, or what the organisation does if key actuarial roles become vacant."
+      },
+      {
+        "type": "heading",
+        "text": "Why this is a board risk, not an HR matter"
+      },
+      {
+        "type": "paragraph",
+        "text": "An HR team can track actuarial headcount and manage retention packages. What HR cannot do is assess the governance implications of actuarial capacity constraints for the board's regulatory obligations. A Singapore insurer whose Appointed Actuary or Chief Actuary departs unexpectedly faces a gap that affects MAS notification obligations, ORSA timelines, and potentially the sign-off capacity for new products or capital transactions. The board's risk register should include actuarial capacity risk — not because it is likely to crystallise, but because when it does, it is a regulatory event, not simply a recruitment challenge."
+      },
+      {
+        "type": "pullquote",
+        "text": "Every Singapore insurance board approves an ORSA. Almost none of them have discussed what happens if the person who built it leaves before the next one is due."
+      },
+      {
+        "type": "heading",
+        "text": "What a board-level response looks like"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add actuarial capacity risk to the enterprise risk register with a named owner — typically the Chief Actuary or CFO — and a succession plan for the Appointed Actuary role that the board has reviewed",
+          "Ask management annually whether the actuarial function has adequate capacity for the regulatory workload it will face in the next 12 months — not just whether it is currently adequate, but whether it will be adequate given the pipeline of regulatory submissions",
+          "Understand the organisation's actuarial dependency on external consultants — many Singapore insurers rely significantly on external actuarial input for peak regulatory periods, and the board should know this exposure",
+          "Support investment in actuarial pipeline development — mentoring programmes, study support, and exam time for pre-fellowship staff are retention tools, and the board can signal their importance through the resources it approves"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The boards that handle actuarial capacity risk well are not those that have solved it — nobody has solved a structural market constraint. They are the ones that have named it, built a succession framework for the most critical roles, and ensured that management has a plan for the scenario they would otherwise be managing in crisis mode."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is there an actuarial shortage in Singapore?",
+        "answer": "Singapore's actuarial talent shortage reflects structural demand-supply pressure: regulatory requirements under MAS's RBC2, ORSA, IFRS 17, and climate stress testing have expanded the demand for qualified actuarial input, while the fellowship qualification pipeline — candidates progressing to full membership of the IFoA or SOA — has not expanded at the same rate. Regional competition for qualified actuaries also draws talent away from Singapore-licensed entities."
+      },
+      {
+        "question": "What should a Singapore insurance board do about actuarial talent risk?",
+        "answer": "Insurance boards should include actuarial capacity risk in the enterprise risk register, ensure a succession plan exists for the Appointed Actuary role, and ask management annually whether the actuarial function has adequate capacity for the regulatory workload ahead — not just current headcount. The board should also understand the organisation's dependency on external actuarial consultants during peak regulatory periods."
+      }
+    ]
   }
 ]
