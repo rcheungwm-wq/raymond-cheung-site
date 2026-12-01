@@ -8264,5 +8264,74 @@
         "answer": "Insurance boards should include actuarial capacity risk in the enterprise risk register, ensure a succession plan exists for the Appointed Actuary role, and ask management annually whether the actuarial function has adequate capacity for the regulatory workload ahead — not just current headcount. The board should also understand the organisation's dependency on external actuarial consultants during peak regulatory periods."
       }
     ]
+  },
+  {
+    "id": "52",
+    "title": "Every Singapore Insurance Board Needs an Appointed Actuary Succession Plan — Almost None Have One",
+    "summary": "The Appointed Actuary is a statutory role under the Insurance Act. MAS must be notified when it becomes vacant. Most Singapore insurance boards have no plan for what happens if their Appointed Actuary leaves unexpectedly. That gap is a governance failure with regulatory consequences.",
+    "category": "Actuarial",
+    "readingTime": "5 min read",
+    "date": "December 2026",
+    "status": "published",
+    "slug": "appointed-actuary-succession-planning-singapore",
+    "keywords": [
+      "appointed actuary succession planning Singapore",
+      "Singapore insurance appointed actuary board",
+      "MAS appointed actuary notification"
+    ],
+    "relatedSlugs": [
+      "actuarial-talent-shortage-singapore-boards",
+      "mas-regulatory-advisor-singapore",
+      "nominating-committee-succession-planning-singapore"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Under Singapore's Insurance Act, every licensed insurer must appoint an Appointed Actuary who meets MAS's fit-and-proper and qualification criteria. When the Appointed Actuary role becomes vacant — through resignation, incapacity, or removal — MAS must be notified, and the vacancy must be filled within a defined period. The board has direct accountability for ensuring the role is filled and for certifying that the appointee meets the statutory requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "What I observe, in practice, across a significant number of Singapore insurance boards I engage with, is that this statutory accountability has not been translated into a succession plan. The board knows who the Appointed Actuary is. It approves their annual sign-off. It may even understand, in general terms, that the role is statutory. But it has not asked the question that a succession plan answers: if our Appointed Actuary is not available tomorrow, what do we do, in what sequence, within what regulatory timeframe?"
+      },
+      {
+        "type": "heading",
+        "text": "The regulatory timeline is not long"
+      },
+      {
+        "type": "paragraph",
+        "text": "MAS's requirements for notification of an Appointed Actuary vacancy and the appointment of a replacement are specific, and the timelines are not generous. For a board that has not thought about this scenario in advance, the first weeks after an unexpected departure are spent in regulatory communication mode rather than orderly succession mode. That is a governance failure that could have been avoided with a standing succession plan that the board reviews annually and the company secretary can execute from day one of a vacancy."
+      },
+      {
+        "type": "pullquote",
+        "text": "A statutory vacancy notification to MAS is not a crisis in an organisation that planned for it. It is an administrative step in a process that has already been designed."
+      },
+      {
+        "type": "heading",
+        "text": "What a succession plan for the Appointed Actuary role needs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "An identified interim Appointed Actuary — either an internal candidate with the qualifications and MAS fit-and-proper standing to serve in an acting capacity, or a pre-agreed arrangement with an external actuarial firm for interim cover",
+          "A documented notification protocol — who notifies MAS, using which form, within what timeframe, and who has signing authority for that notification in the board's absence",
+          "A standing search mandate — a pre-existing relationship with an executive search firm or actuarial recruitment specialist who can begin a formal search within 48 hours of a vacancy, without a new RFP process",
+          "Board review — the succession plan reviewed by the board (or the risk or audit committee) annually, not just filed and forgotten"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The investment in building this plan is modest — a half-day exercise for a well-prepared management team, with the board's review taking perhaps thirty minutes of a committee meeting. The cost of not having it, in a scenario where the Appointed Actuary departs unexpectedly during a peak regulatory period — an ORSA submission window, a capital transaction, a product launch — is significantly higher."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the Appointed Actuary role in Singapore insurance?",
+        "answer": "Under Singapore's Insurance Act, every licensed insurer must appoint an Appointed Actuary who meets MAS's qualification and fit-and-proper criteria. The Appointed Actuary provides statutory certification on the insurer's financial condition, including the ORSA sign-off, and must meet specific professional qualification requirements set by MAS."
+      },
+      {
+        "question": "What happens if a Singapore insurer's Appointed Actuary resigns?",
+        "answer": "MAS must be notified of the vacancy within the prescribed period under the Insurance Act. The board has direct accountability for ensuring the role is filled by a qualified candidate who meets MAS's fit-and-proper requirements. Without a pre-existing succession plan, the notification and replacement process is managed reactively — with significant governance and regulatory risk if the vacancy falls during a peak compliance period."
+      }
+    ]
   }
 ]
