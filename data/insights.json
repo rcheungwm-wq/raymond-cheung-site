@@ -8543,5 +8543,74 @@
         "answer": "Climate risk training for directors focuses on board oversight duties: understanding physical and transition risk exposure, governing management's climate risk management, discharging obligations under MAS and SGX frameworks, and asking effective challenge questions. Sustainability reporting training focuses on management tasks: how to collect GHG data, prepare a sustainability report under ISSB or GRI standards, and meet SGX disclosure deadlines. Directors benefit from understanding what a sustainability report should contain, but they do not need to know how to prepare one. The two types of training address different roles and different skills."
       }
     ]
+  },
+  {
+    "id": "53",
+    "title": "What MAS's Outsourcing Guidelines Actually Require the Board to Own — Not Just Procurement",
+    "summary": "MAS's outsourcing guidelines for financial institutions are framed as operational requirements. Boards treat them as procurement and IT matters. That framing is wrong, and the gap between what the guidelines require of boards and what most Singapore boards actually do on outsourcing governance is significant.",
+    "category": "Regulation",
+    "readingTime": "6 min read",
+    "date": "December 2026",
+    "status": "published",
+    "slug": "mas-outsourcing-guidelines-insurer-board-oversight",
+    "keywords": [
+      "MAS outsourcing guidelines insurer board oversight",
+      "Singapore financial institution outsourcing governance",
+      "MAS outsourcing policy board Singapore"
+    ],
+    "relatedSlugs": [
+      "mas-regulatory-advisor-singapore",
+      "board-risk-committee-singapore",
+      "mas-notice-126-insurance-boards"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "MAS's outsourcing guidelines — Monetary Authority of Singapore Guidelines on Outsourcing (MAS-G01), applicable to MAS-regulated financial institutions including banks, insurers, and capital markets intermediaries — place specific governance obligations on the board and senior management, not just on the procurement or technology teams that manage vendor relationships day-to-day."
+      },
+      {
+        "type": "paragraph",
+        "text": "The guidelines require: board approval of the outsourcing policy; board oversight of the outsourcing risk framework; and board-level accountability for ensuring that material outsourcing arrangements do not impair MAS's ability to supervise the institution or the institution's ability to meet its regulatory obligations. These are not aspirational governance standards — they are requirements that MAS can and does test during thematic reviews and supervisory engagements."
+      },
+      {
+        "type": "heading",
+        "text": "What most boards actually do"
+      },
+      {
+        "type": "paragraph",
+        "text": "In practice, most Singapore financial institution boards approve an outsourcing policy at inception and then receive periodic summary reports on the outsourcing register — vendor names, service categories, and a RAG status. What they do not typically do is engage with the governance questions behind the register: whether the institution's dependency on specific vendors has grown beyond what the original policy envisioned; whether business continuity plans for critical outsourced services have been tested within the last 12 months; and whether the institution's right to audit its material service providers is actually exercised, or simply documented."
+      },
+      {
+        "type": "pullquote",
+        "text": "An outsourcing register that the board notes annually is not outsourcing governance. It is a list that someone maintains."
+      },
+      {
+        "type": "heading",
+        "text": "What board-level outsourcing governance actually requires"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Annual board review of the outsourcing policy, with specific attention to whether material outsourcing concentrations have developed — single-vendor dependencies, geographic concentrations, or cloud provider concentrations that the original policy did not anticipate",
+          "A board-approved definition of 'material outsourcing' that the institution applies consistently — MAS's guidelines require this, and the definition should be reviewed as the institution's operating model evolves",
+          "Board awareness of audit rights: for each material outsourced service, has the institution exercised its contractual right to audit or receive independent assurance reports in the last 12 months? If not, why not?",
+          "A tested business continuity plan for each material outsourced service — not a plan on paper, but one that has been exercised with management and whose results have been reported to the board"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The boards that handle outsourcing governance well are those that have translated the MAS guidelines into a set of specific, answerable questions that management addresses in its annual outsourcing governance report. That report does not need to be long. It needs to demonstrate that the board's oversight is substantive — that it is asking about vendor concentration, audit exercise, and BCP testing, not just reviewing a list."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What do MAS's outsourcing guidelines require of Singapore insurance boards?",
+        "answer": "MAS's outsourcing guidelines require the board to approve the institution's outsourcing policy, maintain oversight of the outsourcing risk framework, and ensure material outsourcing arrangements do not impair MAS's supervisory access or the institution's regulatory obligations. These requirements apply to all MAS-regulated financial institutions including insurers."
+      },
+      {
+        "question": "What is a material outsourcing arrangement under MAS guidelines?",
+        "answer": "MAS defines material outsourcing as arrangements where disruption or failure of the service provider would significantly impact the institution's business operations, reputation, or ability to meet regulatory obligations. Each institution must maintain its own definition of material outsourcing in its approved policy, applied consistently across its vendor register."
+      }
+    ]
   }
 ]
