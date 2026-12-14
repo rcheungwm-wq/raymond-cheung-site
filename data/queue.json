@@ -361,7 +361,7 @@
   {
     "id": "54",
     "scheduledDate": "2026-12-15",
-    "queueStatus": "pending",
+    "queueStatus": "skipped-duplicate",
     "title": "AI Model Risk Is Different from AI Governance — Singapore Insurance Boards Are Conflating the Two",
     "summary": "MAS's guidance on AI governance in financial services sets expectations at the board and senior management level. AI model risk governance — the specific discipline of validating, monitoring, and controlling the risk in individual AI models — sits below that level and is a technical management responsibility. Conflating the two leaves boards asking the wrong questions and missing the ones that matter.",
     "category": "Technology Risk",

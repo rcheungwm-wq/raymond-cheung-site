@@ -35,6 +35,18 @@ const post = due[0];
 const { scheduledDate, queueStatus, ...insightData } = post;
 
 const insights = JSON.parse(readFileSync(insightsPath, "utf8"));
+
+// A colliding slug breaks route generation and splits ranking signals, so a
+// duplicate must fail the run loudly rather than append and go unnoticed.
+if (insights.some((p) => p.slug === insightData.slug)) {
+  console.error(`duplicate slug, refusing to publish: ${insightData.slug}`);
+  process.exit(1);
+}
+if (insights.some((p) => String(p.id) === String(insightData.id))) {
+  console.error(`duplicate id ${insightData.id}, refusing to publish: ${insightData.slug}`);
+  process.exit(1);
+}
+
 insights.push(insightData);
 writeFileSync(insightsPath, JSON.stringify(insights, null, 2), "utf8");
 
