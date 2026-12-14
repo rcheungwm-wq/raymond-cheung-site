@@ -806,7 +806,7 @@
     "body": [
       {
         "type": "paragraph",
-        "text": "A director asked me last year where she could read MAS's operational resilience guideline. It is a reasonable question with an awkward answer: there is no document by that name. MAS did not issue a standalone operational resilience guideline. It folded the requirements into its revised Guidelines on Business Continuity Management, and it is now consulting on a separate set of updated Guidelines on Operational Risk Management."
+        "text": "A director asked me last year where she could read MAS's operational resilience guideline. It is a reasonable question with an awkward answer: there is no document by that name. MAS does not treat operational resilience as a single instrument. It presents it as an outcome produced by four existing pillars working together: operational risk management, technology and cyber risk, third-party risk, and business continuity management. The obligations a board has to discharge are distributed across those four, and MAS is separately consulting on updated Guidelines on Operational Risk Management."
       },
       {
         "type": "paragraph",
@@ -818,7 +818,7 @@
       },
       {
         "type": "paragraph",
-        "text": "MAS revised its Business Continuity Management Guidelines in 2021 and used that revision to incorporate operational resilience thinking, rather than issuing a parallel regime. The BCM Guidelines place clear obligations on the board or a delegated board committee: to ensure there is an effective framework, that the BCM function is adequately resourced, and that the framework is independently audited. Senior management provides the board with an annual attestation on the institution's state of preparedness, and that attestation is available to MAS on request."
+        "text": "MAS issued its current Guidelines on Business Continuity Management on 6 June 2022, following a consultation the year before, and used them to carry the operational resilience thinking rather than issuing a parallel regime. The guidelines apply to all financial institutions under section 27A(6) of the Monetary Authority of Singapore Act. They place clear obligations on the board or a delegated board committee: to ensure there is an effective framework, that the BCM function is adequately resourced, and that the framework is independently audited. Senior management provides the board with an annual attestation on the institution's state of preparedness, and that attestation is available to MAS on request."
       },
       {
         "type": "paragraph",
@@ -834,11 +834,11 @@
       },
       {
         "type": "paragraph",
-        "text": "That is not an IT question. It is a question about customer harm, about regulatory tolerance, and about the institution's obligations, and the only body positioned to answer it is the board. What happens on most boards is that management arrives with recovery time objectives already set, derived from what the current infrastructure can support. The board approves them. The logic has run backwards: capability has defined tolerance, when tolerance should be defining required capability."
+        "text": "That is not an IT question. It is a question about customer harm, about regulatory tolerance, and about the institution's obligations, and the only body positioned to answer it is the board. MAS gives the judgment a name and a unit: the BCM Guidelines are service-centric, and require a Service Recovery Time Objective, or SRTO, to be set for each critical business service. What happens on most boards is that management arrives with the SRTOs already set, derived from what the current infrastructure can support. The board approves them. The logic has run backwards: capability has defined tolerance, when tolerance should be defining required capability."
       },
       {
         "type": "pullquote",
-        "text": "Recovery time objectives derived from what the systems can currently do are not a statement of the board's risk tolerance. They are a description of the status quo with the board's signature on it."
+        "text": "A Service Recovery Time Objective derived from what the systems can currently do is not a statement of the board's risk tolerance. It is a description of the status quo with the board's signature on it."
       },
       {
         "type": "heading",
@@ -848,7 +848,7 @@
         "type": "list",
         "items": [
           "Critical services are defined from the outside in. The test is which services, if disrupted, would cause unacceptable harm to policyholders or the market. Institutions that define critical services from the inside out, by listing systems and ranking them by internal importance, consistently miss services that depend on a third party or on a manual process that nobody classified as a system.",
-          "Disruption tolerances are set before capability is assessed, and the gap is explicit. The board should see, for each critical service, the tolerance it has set, the capability currently demonstrated, and the gap between them with a remediation plan and a date. A board that only ever sees recovery objectives that are being met is not seeing the picture.",
+          "Service Recovery Time Objectives are set before capability is assessed, and the gap is explicit. The board should see, for each critical business service, the SRTO it has set, the capability currently demonstrated, and the gap between them with a remediation plan and a date. A board that only ever sees recovery objectives that are being met is not seeing the picture.",
           "Severe but plausible scenarios are actually severe. The scenarios tested should include the ones management would rather not test: simultaneous loss of a primary site and a key third party, a prolonged outage rather than a brief one, and a scenario where the recovery plan itself partially fails. Testing a scenario the plan is known to handle produces reassurance rather than information.",
           "Third party and concentration risk is in scope. Most material operational disruption now arrives through a service provider, which puts resilience squarely alongside the obligations in MAS's outsourcing and technology risk frameworks. A board that governs internal recovery capability while treating provider resilience as a procurement matter has governed the smaller half of the problem."
         ]
@@ -859,7 +859,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A resilience report that would satisfy a supervisor has a specific shape. It lists the critical services. For each, it states the board-set disruption tolerance, the capability demonstrated in the most recent test, and the gap. It names the third parties each critical service depends on, and says what is known about their resilience. It reports what the last severe scenario test found, including what did not work, and tracks remediation items with ages rather than reporting a snapshot."
+        "text": "A resilience report that would satisfy a supervisor has a specific shape. It lists the critical business services. For each, it states the board-set SRTO, the capability demonstrated in the most recent test, and the gap. It names the third parties each critical service depends on, and says what is known about their resilience. It reports what the last severe scenario test found, including what did not work, and tracks remediation items with ages rather than reporting a snapshot."
       },
       {
         "type": "paragraph",
@@ -869,11 +869,11 @@
     "faqs": [
       {
         "question": "Is there a MAS operational resilience guideline?",
-        "answer": "There is no standalone document by that name. MAS incorporated operational resilience requirements into its revised Guidelines on Business Continuity Management rather than issuing a separate regime. In addition, on 6 March 2026 MAS issued a consultation paper on Updated Guidelines on Operational Risk Management, which remains a consultation and is therefore not final."
+        "answer": "There is no standalone document by that name. MAS treats operational resilience as an outcome of four existing pillars: operational risk management, technology and cyber risk, third-party risk, and business continuity management. The BCM component sits in the Guidelines on Business Continuity Management issued on 6 June 2022. In addition, on 6 March 2026 MAS issued a consultation paper on Updated Guidelines on Operational Risk Management, which closed on 20 April 2026 and which I have not been able to confirm as finalised."
       },
       {
         "question": "What do the MAS BCM Guidelines require of the board?",
-        "answer": "The board, or a board committee it delegates to, must ensure there is an effective business continuity management framework, that the BCM function is adequately resourced, and that the framework is subject to independent audit. Senior management provides the board with an annual attestation on the institution's state of preparedness, which is available to MAS on request."
+        "answer": "The board, or a board committee it delegates to, must ensure there is an effective business continuity management framework, that the BCM function is adequately resourced, and that the framework is subject to independent audit. The guidelines are service-centric, requiring a Service Recovery Time Objective for each critical business service, and state that the board and senior management are ultimately responsible. Senior management provides the board with an annual attestation on the institution's state of preparedness, which is available to MAS on request."
       },
       {
         "question": "What does MAS's March 2026 operational risk consultation propose for boards?",
@@ -885,7 +885,7 @@
       },
       {
         "question": "What should a board-level operational resilience report contain?",
-        "answer": "A list of critical services; for each, the board-set disruption tolerance, the capability demonstrated in the most recent test, and the gap between them; the third parties each critical service depends on and what is known about their resilience; findings from the last severe but plausible scenario test, including what failed; and remediation items tracked with their ages rather than presented as a snapshot."
+        "answer": "A list of critical business services; for each, the board-set Service Recovery Time Objective, the capability demonstrated in the most recent test, and the gap between them; the third parties each critical service depends on and what is known about their resilience; findings from the last severe but plausible scenario test, including what failed; and remediation items tracked with their ages rather than presented as a snapshot."
       }
     ]
   }

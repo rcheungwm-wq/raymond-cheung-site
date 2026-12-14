@@ -118,6 +118,44 @@ should be re-verified (dates/effective terms can move) before publishing.
 - [q] `esg-greenwashing-litigation-risk-singapore-boards` — QUEUED id 95, scheduled 2027-01-05. **Premise corrected:** there is still no completed public greenwashing enforcement action in Singapore as at Dec 2026, so the angle is why that is not reassurance (disclosure volume outrunning assurance), not "litigation has arrived". Anchors: Market Forces complaint to SGX 24 Feb 2026 re coal financing (no public response yet), SGX Mainboard Listing Rule 114, Companies Act 1967 directors' duties. Do NOT cite the S$50,000 penalty figure circulating on low-quality sites; it could not be verified against primary legislation.
 - [q] `operational-resilience-mas-guidelines-insurer-boards` — QUEUED id 96, scheduled 2027-01-12. **Premise corrected:** there is no standalone MAS operational resilience guideline. Requirements sit inside the 2021-revised BCM Guidelines, plus MAS's 6 Mar 2026 consultation on Updated Guidelines on Operational Risk Management (still a consultation, do not state as final). Angle: the board-only judgment is service disruption tolerance, and most boards approve recovery objectives derived from current capability, inverting the logic.
 
+### Post backlog — Round 3 (added 2026-12-14, replaces the exhausted Round 2 list)
+Built from live research on the MAS and SGX pipeline as at Dec 2026, plus a gap analysis of all 95
+published and queued posts. The corpus is saturated in Governance (21), Regulation (16) and ESG (13),
+and thin in Actuarial (1), Insurance Innovation (3), Insurance Capital (4), Enterprise Risk (6) and
+Climate Risk (6). Tier 3 below deliberately targets the thin categories, which is also where Raymond's
+actuarial positioning is least supported by content. Re-verify each anchor before writing: two Round 2
+premises were wrong and one date in a queued post had to be corrected on 2026-12-14.
+
+**Corpus accuracy notes, carry these forward:**
+- Large non-listed company climate timeline MOVED. Scope 1+2 went FY2027 to **FY2030**; their Scope 3
+  is now **voluntary with no firm date** (the old ~FY2029 expectation is gone). Assurance: FY2029
+  listed, FY2032 large non-listed. Size test is revenue >= S$1bn **and** assets >= S$500m, both limbs.
+  Scope 3 mandatory for STI constituents from FY2026 remains correct.
+- MAS BCM Guidelines were issued **6 June 2022**, not 2021. The 2021 item was only a consultation.
+- MAS presents operational resilience as an outcome of four pillars (operational risk, technology and
+  cyber risk, third-party risk, BCM), not as one instrument. BCM is service-centric and uses a Service
+  Recovery Time Objective (SRTO) per critical business service.
+
+TIER 1, time-sensitive, write these first:
+- [ ] `code-of-corporate-governance-review-2027-singapore` : CGAC and SGX RegCo review published 27 Oct 2026, consultation **closes 27 Jan 2027**. Proposes a **five-seat directorship cap** counting SGX seats, overseas listed seats and manager-of-listed-REIT/business-trust seats (mandatory vs comply-or-explain undecided); moves the lead independent director provision into the Listing Rules instead of mandating an independent chair; requires explanation of safeguards where chair is also CEO; extends capital management disclosure beyond dividends. Angle: the cap could force resignations across multiple boards and the window closes before the 2027 AGM cycle. Board-committee independence proposals appeared only in a headline, UNCONFIRMED, do not assert.
+- [ ] `quantum-safe-migration-singapore-financial-boards` : MAS consultation P019-2026 published 6 Nov 2026, closed 23 Nov 2026, proposing a circular with supervisory expectations and indicative migration timelines. **Zero coverage in the corpus** and the strongest net-new candidate. Angle: this is a multi-year capital and vendor-dependency question arriving before most boards have heard the term, not a cryptography lecture.
+- [ ] `mas-ai-risk-management-guidelines-2027-deadline` : final guidelines issued 7 Oct 2026, **effective 7 Oct 2027** for Sections 3 to 4 (board oversight, AI identification, inventory, risk materiality) and 7 Oct 2028 for Sections 5 to 6 (life cycle controls, capability). Issued as guidelines, not a notice. Angle must avoid the three existing AI posts: focus on the hard first-phase deadline and the inventory obligation reaching material SaaS vendors boards never classified as AI.
+
+TIER 2, dated but awaiting an outcome, check status before writing:
+- [ ] `mas-corporate-governance-regulations-outcome-2027` : P016-2026 published 30 Sept 2026, **closed 9 Dec 2026**, covering banks, insurers and designated financial holding companies, proposing amendments to the Corporate Governance Regulations. Final regulations imminent. The corpus covers the consultation (`mas-cg-consultation-board-appointments-september-2026`); only the OUTCOME is new, so wait for it to issue.
+- [ ] `director-penalties-cala-act-singapore-boards` : Corporate and Accounting Laws (Amendment) Act 2025 phase 1 commenced 6 May 2026: director fine cap raised **S$5,000 to S$20,000**, imprisonment up to 12 months available alongside fines, and a CDSA money-laundering conviction now disqualifies. Later phases commence by Gazette notification with no confirmed 2027 date, and phase boundaries are murky in secondary sources. Angle: personal consequence, which pairs naturally with the AML gap in Tier 3.
+- [ ] `fidrec-expansion-outcome-singapore-boards` : P017-2026 issued 16 Oct 2026, closed 30 Nov 2026, would require MPI, SPI and stablecoin issuer licensees to join FIDReC, excepting e-wallet providers storing e-money. No response to feedback published. Corpus has the proposal post, so write only the outcome.
+- [ ] `shareholder-requisitioned-meetings-sgx-2027` : SGX RegCo reportedly to require issuers to facilitate shareholder-requisitioned general meetings from **11 Jan 2027**, with requisitionists able to convene themselves on failure. **VERIFY AGAINST THE SGX RULEBOOK FIRST**: only one weak secondary source was found. The driving cases are confirmed via SGXNet: Asti (2023) and Fu Yu (2025, 29.45% holder, board refused on special notice grounds, RegCo intervened 11 Feb 2025).
+- [~] `sgx-enhanced-disclosure-two-milestones-2027` : SKIPPED unless the existing `sgx-regco-disclosure-rules-2027-board-preparation` post is checked first and found not to cover it. The one genuinely new point is a timing trap most coverage blurs: having a dividend policy, IR policy and shareholder-engagement website is in force **1 Jan 2027**, but the annual report disclosures apply only to **FYs commencing on or after 1 Jan 2027**, so first compliant reports land in 2028. Source: SGX response paper MPR.80.26.002, 21.09.26.
+
+TIER 3, evergreen gaps with zero or near-zero coverage, no date anchor needed:
+- [ ] `ifrs-17-governance-singapore-insurance-boards` : **zero mentions of IFRS 17 anywhere in 95 posts.** The largest single content gap and squarely in Raymond's actuarial territory. Angle: the standard changed what the board is looking at, not just how finance reports it, and most boards still read the old shape of profit emergence.
+- [ ] `reserving-governance-singapore-insurance-boards` : reserve adequacy appears only in passing in two posts. Angle: the board is asked to accept a reserving result produced by people who all have institutional reasons to be comfortable, and has no independent means to test it. Pairs with the Appointed Actuary material already published.
+- [ ] `aml-financial-crime-governance-singapore-boards` : four passing mentions, no standalone post, despite being a first-order board topic. Anchor it on the CDSA disqualification in the CALA Act phase 1 and MAS's enforcement posture.
+- [ ] `risk-culture-measurement-singapore-boards` : **zero mentions.** Angle: boards are told culture matters and are given engagement survey scores, which measure sentiment rather than whether people escalate bad news. What a board can actually measure.
+- [ ] `product-governance-fair-dealing-singapore-insurers` : one passing mention. Angle: fair dealing outcomes are a board obligation, and product approval is where conduct risk is created rather than detected.
+- [ ] `insurance-group-supervision-singapore-boards` : **zero mentions.** Angle: what a Singapore subsidiary board owes its own regulator when group sets strategy, and where local board duty diverges from group direction.
+
 ### Published (73 posts, Sept 2026 onward)
 - ✅ Climate transition governance
 - ✅ Risk appetite decisions
