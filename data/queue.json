@@ -428,5 +428,465 @@
         "answer": "MAS's FEAT principles require boards and senior management of MAS-regulated financial institutions to maintain oversight of AI use, ensure AI is deployed fairly, ethically, with accountability and transparency, and that the institution has adequate governance structures in place. MAS has indicated that AI governance will be a focus area in supervisory reviews of financial institutions from 2026 onwards."
       }
     ]
+  },
+  {
+    "id": "93",
+    "scheduledDate": "2026-12-22",
+    "queueStatus": "pending",
+    "slug": "insurance-ma-due-diligence-governance-singapore",
+    "title": "What a Singapore Insurance Board Should Diligence in M&A, Not Just What the Bankers Show It",
+    "summary": "The diligence pack a Singapore insurance board receives in an acquisition is built by advisers paid to close the deal. It covers financials and legal exposure well. It rarely covers the four things most likely to destroy value after completion.",
+    "category": "Board Advisory",
+    "readingTime": "8 min read",
+    "date": "December 2026",
+    "datePublished": "2026-12-22",
+    "status": "published",
+    "keywords": [
+      "insurance M&A due diligence Singapore",
+      "MAS approval acquisition insurer Singapore",
+      "insurance board M&A governance",
+      "insurer change of control Singapore"
+    ],
+    "relatedSlugs": [
+      "mas-notice-126-insurance-boards",
+      "reinsurance-governance-singapore",
+      "insurance-capital-singapore-mas"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "I have sat on both sides of insurance transactions in Singapore, and the pattern is consistent. By the time a board is asked to approve an acquisition, it has received a diligence pack running to several hundred pages. The financial diligence is thorough. The legal diligence is thorough. The tax structuring is thorough. And almost none of it addresses the questions that determine whether the deal works three years after completion."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is not because the advisers are negligent. It is because the diligence pack answers the questions the advisers were retained to answer, and those questions are framed around completing the transaction. The board's question is different. The board is asking whether the combined entity will be prudently run, adequately capitalised and governable. Nobody in the deal team is paid to answer that."
+      },
+      {
+        "type": "heading",
+        "text": "What MAS approval actually requires, and why it matters earlier than boards expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Any acquisition of a Singapore-incorporated licensed insurer runs through MAS. Prior approval is required before a person acquires 5 per cent or more of the voting shares, and separately before obtaining effective control, which is generally assessed at the 20 per cent level. Approval is also required for a change in the key executive person, the chairman or a director, and for any reduction in paid-up capital. Every controller must be approved by MAS as fit and proper."
+      },
+      {
+        "type": "paragraph",
+        "text": "The criterion that matters most to a board is the one that sounds the most general. MAS assesses the likely influence of the people involved on whether the insurer will continue to conduct its business prudently. That is not a documentation test. It is a judgment about whether the acquirer will run the business well, and MAS forms it from the acquirer's financial strength, the effect of the transaction on capital adequacy, and the continuity of protection for policyholders."
+      },
+      {
+        "type": "paragraph",
+        "text": "Boards consistently treat the approval as a post-signing workstream. It is not. The conditions MAS attaches to approval can materially change the economics of a transaction, including commitments on capital maintenance, dividend restrictions or governance arrangements. A board that approves a binding offer before it understands the likely shape of those conditions has approved an unknown."
+      },
+      {
+        "type": "heading",
+        "text": "The four things the board should diligence that the pack will not cover"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Reserve adequacy on an independent basis. The target's reserves have been signed off by the target's appointed actuary, reviewed by the target's auditor, and presented by the target's management. All three have institutional reasons to be comfortable. The board needs a view formed by someone with no relationship to the target, working from claims data rather than from the reserving report. Where a board cannot get that, it should treat the reserve position as an assumption rather than a fact, and price it accordingly.",
+          "Reinsurance programme continuity. Most reinsurance treaties contain change-of-control provisions. Some allow the reinsurer to terminate, others to reprice at renewal. A board that has not had the treaty wording reviewed for these clauses does not know whether it is buying a business with its reinsurance protection intact or a business that will be renegotiating its entire programme under duress in the first renewal cycle after completion. This is routinely missed because reinsurance sits between the legal and actuarial workstreams and neither treats it as theirs.",
+          "The conditions attached to MAS approval, in draft. The board should see the likely approval conditions before it commits, not after. Where the transaction depends on capital being released from the target, or on a particular governance structure, and MAS is likely to condition approval on the opposite, the board needs that information while it can still act on it.",
+          "Key person and risk function continuity. Insurance businesses depend on a small number of people who hold the underwriting judgment, the reserving judgment and the regulatory relationships. The board should know, by name, who those people are at the target, which of them are contractually likely to stay, and what the plan is if the appointed actuary or the chief risk officer leaves within twelve months. Given the depth of Singapore's actuarial talent constraints, an assumption that these roles can simply be rehired is not a plan."
+        ]
+      },
+      {
+        "type": "pullquote",
+        "text": "The diligence pack tells the board whether the transaction can be completed. It does not tell the board whether the resulting business can be run. Those are different questions, and only one of them is the board's."
+      },
+      {
+        "type": "heading",
+        "text": "Where integration risk actually sits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Boards tend to think about integration as a systems and headcount exercise. In insurance, the integration risk that matters is the quiet divergence between two risk appetites. The acquirer has an underwriting discipline, a reserving philosophy and a tolerance for volatility. So does the target. If those differ materially and nobody reconciles them explicitly, what happens in practice is that the more aggressive of the two prevails in the business lines where it has the stronger personalities, and the board discovers the combined risk profile two or three reserving cycles later."
+      },
+      {
+        "type": "paragraph",
+        "text": "The mechanism for preventing this is unglamorous. It is a single reconciled risk appetite statement, approved by the board of the combined entity, with explicit decisions where the two previous positions conflicted. If the board cannot point to that document and the decisions inside it, integration has been delegated rather than governed."
+      },
+      {
+        "type": "heading",
+        "text": "The questions to ask before approving the mandate"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not before approving the transaction, which is usually too late to change anything. Before approving the mandate that sets the deal team running. Ask what independent actuarial view the board will receive and who will produce it. Ask who is reviewing the reinsurance treaty wording for change-of-control provisions and when the board will see that analysis. Ask when the board will see the likely MAS approval conditions and what the plan is if they are more restrictive than modelled. Ask who at the target the business cannot afford to lose, and what retention looks like for them."
+      },
+      {
+        "type": "paragraph",
+        "text": "A board that asks these four questions at mandate stage will get better answers than one that asks them at approval stage, because at mandate stage there is still time to produce them. This connects directly to what MAS expects of the board under [MAS Notice 126](/insights/mas-notice-126-insurance-boards), which places the enterprise risk management framework and risk appetite with the board rather than with management. An acquisition is the single largest change a board can make to its risk profile. Treating the diligence pack as sufficient is the clearest evidence that the framework is documentation rather than governance."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an acquisition of a Singapore insurer need MAS approval?",
+        "answer": "Yes. Prior MAS approval is required before acquiring 5 per cent or more of the voting shares of a Singapore-incorporated licensed insurer, and separately before obtaining effective control, generally assessed at the 20 per cent level. Approval is also required for a change in the key executive person, chairman or a director, and for a reduction in paid-up capital. Every controller must be approved by MAS as fit and proper."
+      },
+      {
+        "question": "What does MAS look at when approving a change of control of an insurer?",
+        "answer": "MAS assesses the likely influence of the people involved on whether the insurer will continue to conduct its business prudently. In practice that judgment is informed by the acquirer's financial strength, the effect of the transaction on the insurer's capital adequacy, and the continuity of protection for policyholders. MAS may attach conditions to its approval, which can affect capital maintenance, dividends or governance arrangements."
+      },
+      {
+        "question": "What should an insurance board diligence that financial and legal advisers typically will not?",
+        "answer": "Four areas: reserve adequacy assessed independently of the target's own actuary and auditor; reinsurance treaty change-of-control provisions, which can allow termination or repricing on completion; the likely conditions MAS will attach to its approval, seen in draft before the board commits; and continuity of the small number of key people who hold underwriting, reserving and regulatory relationships at the target."
+      },
+      {
+        "question": "Why do reinsurance change-of-control clauses get missed in insurance M&A?",
+        "answer": "Reinsurance treaty wording sits between the legal and actuarial workstreams, and neither team typically treats it as its own responsibility. The legal team reviews corporate contracts, the actuarial team models the reinsurance economics, and nobody reads the treaties for change-of-control provisions. The board should ask explicitly who is doing that review and when it will see the result."
+      },
+      {
+        "question": "When should an insurance board start asking these questions?",
+        "answer": "At mandate stage, when the deal team is being appointed, not at approval stage. At mandate stage there is still time to commission an independent actuarial view, have treaty wording reviewed and engage with MAS on likely approval conditions. By the time the board is asked to approve a binding offer, most of these answers can no longer be produced in time to change the decision."
+      }
+    ]
+  },
+  {
+    "id": "94",
+    "scheduledDate": "2026-12-29",
+    "queueStatus": "pending",
+    "slug": "fit-and-proper-criteria-mas-directors",
+    "title": "What MAS's Fit and Proper Criteria Actually Test For in a Director",
+    "summary": "Most directors treat fit and proper as a background check cleared at appointment. It is a continuing obligation assessed on three limbs, and the limb that catches people is not the one they prepare for.",
+    "category": "Regulation",
+    "readingTime": "7 min read",
+    "date": "December 2026",
+    "datePublished": "2026-12-29",
+    "status": "published",
+    "keywords": [
+      "MAS fit and proper criteria directors",
+      "FSG-G01 Singapore",
+      "fit and proper test Singapore director",
+      "MAS director approval Singapore"
+    ],
+    "relatedSlugs": [
+      "mas-corporate-governance-guidelines-insurers-singapore",
+      "board-risk-committee-singapore",
+      "mas-notice-126-insurance-boards"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "When a director is appointed to a MAS-regulated financial institution in Singapore, somebody in the company secretarial team sends them a form. The director completes it, discloses any regulatory history, signs a declaration and hears nothing further. The reasonable conclusion is that fit and proper is a background check, cleared once at appointment and then finished with."
+      },
+      {
+        "type": "paragraph",
+        "text": "That conclusion is wrong in two ways, and both of them matter. Fit and proper is a continuing standard, not an entry gate. And it is assessed on three limbs, of which the one directors prepare for is the one least likely to cause a problem."
+      },
+      {
+        "type": "heading",
+        "text": "Where the standard comes from"
+      },
+      {
+        "type": "paragraph",
+        "text": "MAS's Guidelines on Fit and Proper Criteria, numbered FSG-G01, set the standard across MAS-regulated activities. The guidelines were most recently revised on 30 May 2025. They apply to each director and the chief executive or equivalent, and the 2025 revision extended the covered population to include material risk personnel, meaning individuals whose decisions can significantly affect the institution's safety and soundness, with the chief risk officer named among the roles in scope."
+      },
+      {
+        "type": "paragraph",
+        "text": "That extension is worth pausing on, because it tells you how MAS thinks about the standard. Fit and proper is not a formality attached to a job title. It attaches to influence. If an individual's judgment can move the institution's risk profile materially, MAS wants that individual assessed, whatever their place on the organisation chart."
+      },
+      {
+        "type": "heading",
+        "text": "The three limbs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Honesty, integrity and reputation. This is the limb directors prepare for. It covers regulatory findings, criminal matters, civil judgments, disciplinary action by a professional body, and conduct bearing on whether the person can be relied upon to act honestly. It is largely disclosure-driven, and for most directors it is clean and stays clean.",
+          "Competence and capability. This is the limb that catches people. It asks whether the individual has the knowledge, skills and experience to carry out the specific role they hold, in the specific institution they hold it in. It is not a question about general seniority. A distinguished career in one sector does not establish competence for a board seat in another.",
+          "Financial soundness. This covers the individual's own financial position, including bankruptcy, judgment debts and arrangements with creditors. It is relevant because personal financial distress is a recognised pressure point for conduct risk."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why competence is the limb that creates exposure"
+      },
+      {
+        "type": "paragraph",
+        "text": "In my experience advising Singapore boards, the honesty limb almost never becomes an issue for an existing director. Problems arise on the competence limb, and they arise in a specific pattern. A board recruits a well-regarded executive from outside financial services for their commercial judgment or their market access. The appointment is sensible on its own terms. What nobody does is ask what that director needs to understand about the regulatory environment in order to discharge the role, and then provide it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The result is a director who is unquestionably capable, and whose competence for this particular role has never been established or developed. If the institution then has a supervisory issue in an area that director was responsible for overseeing, the competence question is asked retrospectively, under conditions where the answer is being reconstructed rather than evidenced."
+      },
+      {
+        "type": "pullquote",
+        "text": "Competence is not a statement about a director's career. It is a statement about the fit between a specific person and a specific role in a specific institution, and it has to be established rather than assumed."
+      },
+      {
+        "type": "heading",
+        "text": "The continuing obligation most boards do not operationalise"
+      },
+      {
+        "type": "paragraph",
+        "text": "Because the assessment happens at appointment, most boards have no process for the fact that it continues. Circumstances change. A director's other commitments expand to the point where their capacity to discharge the role is in question. A regulatory matter arises at another company where they serve. Their personal financial position changes. None of this reaches the board unless somebody has built a mechanism for it to."
+      },
+      {
+        "type": "paragraph",
+        "text": "The mechanism is not complicated: an annual confirmation from each director covering the matters relevant to all three limbs, with an obligation to notify the chairman promptly if anything changes in between. Many Singapore boards already run something like this for conflicts of interest and simply never extended it. Where it does not exist, the board's position is that it assessed fit and proper once, at a point that may be several years in the past, and has no basis for saying anything about the position today."
+      },
+      {
+        "type": "heading",
+        "text": "What a board should actually do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Extend the annual conflicts declaration to cover the three fit and proper limbs, with a between-meetings notification duty to the chairman.",
+          "At appointment, document what this specific role requires the director to understand, and what induction or training will close any gap. This is the evidence that competence was considered rather than assumed.",
+          "Check whether the institution's material risk personnel have been identified following the 2025 revision, and whether the chief risk officer and equivalent roles have been assessed. Many institutions have not revisited this.",
+          "Where a director oversees a technical area, such as capital adequacy, technology risk or reserving, be honest about whether the board collectively has the capability to challenge management on it, or whether it is accepting assurance."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That last point is the one that connects fit and proper to everything else MAS expects of a board. The standard is not asking whether your directors are impressive people. It is asking whether this board, as constituted, can govern this institution. Boards that treat the question as an administrative formality tend to find out the answer at the least convenient moment. The related obligations under [MAS's corporate governance guidelines for insurers](/insights/mas-corporate-governance-guidelines-insurers-singapore) and the risk oversight expectations discussed in [what a board risk committee should look like](/insights/board-risk-committee-singapore) run on the same logic."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are MAS's fit and proper criteria?",
+        "answer": "MAS's Guidelines on Fit and Proper Criteria (FSG-G01) set the standard applied across MAS-regulated activities in Singapore. They assess an individual on three limbs: honesty, integrity and reputation; competence and capability; and financial soundness. They apply to each director and the chief executive or equivalent, and the guidelines were most recently revised on 30 May 2025."
+      },
+      {
+        "question": "Who does the fit and proper standard apply to?",
+        "answer": "Each director and the chief executive or equivalent person of a MAS-regulated institution. The 30 May 2025 revision extended the covered population to include material risk personnel, meaning individuals whose decisions can significantly affect the institution's safety and soundness, with the chief risk officer named among the roles in scope. The standard attaches to influence rather than to job title alone."
+      },
+      {
+        "question": "Is fit and proper a one-time check at appointment?",
+        "answer": "No. It is a continuing standard. Circumstances relevant to all three limbs can change after appointment, including a director's capacity to discharge the role, regulatory matters at other companies they serve, and their personal financial position. Most boards assess the standard once at appointment and have no mechanism to keep it current, which leaves them unable to say anything about the position today."
+      },
+      {
+        "question": "Which fit and proper limb causes the most problems for directors?",
+        "answer": "Competence and capability. The honesty and integrity limb is disclosure-driven and is usually clean. Competence asks whether a specific individual has the knowledge, skills and experience for a specific role in a specific institution, which is not established by a distinguished career elsewhere. Problems typically arise when a board recruits strong commercial judgment from outside financial services and never defines or closes the regulatory knowledge gap."
+      },
+      {
+        "question": "How should a Singapore board keep fit and proper current?",
+        "answer": "Extend the annual conflicts of interest declaration to cover all three limbs, with a duty to notify the chairman promptly of any change between meetings. At appointment, document what the specific role requires the director to understand and what induction will close any gap, which evidences that competence was considered. Also confirm whether material risk personnel have been identified following the 2025 revision."
+      }
+    ]
+  },
+  {
+    "id": "95",
+    "scheduledDate": "2027-01-05",
+    "queueStatus": "pending",
+    "slug": "esg-greenwashing-litigation-risk-singapore-boards",
+    "title": "Greenwashing Is Now a Board Liability Question in Singapore, Not a Marketing One",
+    "summary": "No Singapore greenwashing complaint has yet produced a public enforcement action. That is not reassurance. Disclosure obligations are expanding faster than assurance, and the liability routes to the board are already in place.",
+    "category": "ESG",
+    "readingTime": "7 min read",
+    "date": "January 2027",
+    "datePublished": "2027-01-05",
+    "status": "published",
+    "keywords": [
+      "greenwashing risk Singapore boards",
+      "ESG director liability Singapore",
+      "greenwashing litigation Singapore",
+      "SGX sustainability disclosure liability"
+    ],
+    "relatedSlugs": [
+      "sustainability-reporting-singapore-sgx",
+      "issb-scope3-sti-companies-singapore-fy2026",
+      "esg-advisory-meaning-singapore-boards"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "In February 2026, the Australian climate group Market Forces filed a complaint with SGX against a Singapore bank over financing that enabled industrial coal power generation in Indonesia. As at the time of writing, that complaint has not produced a public response or a formal enforcement action from the regulators. Neither has any other greenwashing complaint filed with SGX."
+      },
+      {
+        "type": "paragraph",
+        "text": "Boards read that as comfort. It is the opposite. The absence of enforcement in a jurisdiction where the disclosure obligations are expanding rapidly tells you that the gap between what companies are now required to say and what anyone has verified is still widening. Enforcement arrives at the end of that process, not the beginning."
+      },
+      {
+        "type": "heading",
+        "text": "Why the exposure is building rather than receding"
+      },
+      {
+        "type": "paragraph",
+        "text": "Singapore's climate disclosure regime is moving from voluntary narrative to mandated, quantified and eventually assured data. Scope 3 emissions reporting became mandatory for Straits Times Index constituent companies from FY2026. Large non-listed companies come into scope on their own timetable, and external assurance over Scope 1 and Scope 2 emissions follows for listed companies later in the phase-in."
+      },
+      {
+        "type": "paragraph",
+        "text": "Each step in that sequence converts a soft statement into a hard assertion. A sustainability report that said the company was committed to reducing emissions carried very little legal weight. A report that states a Scope 3 figure, in a filing for which directors are responsible, is a representation capable of being wrong. The volume of such representations is increasing every reporting cycle, and the assurance that would catch errors is arriving several years behind the obligation to make them."
+      },
+      {
+        "type": "pullquote",
+        "text": "A commitment cannot be false. A number can. Singapore's disclosure regime is converting the first into the second faster than most boards have adjusted their assurance to match."
+      },
+      {
+        "type": "heading",
+        "text": "The three routes by which this reaches the board"
+      },
+      {
+        "type": "list",
+        "items": [
+          "SGX Listing Rule 114. Under the Mainboard Rules, an issuer's directors and executive officers are responsible for ensuring that information submitted to SGX is accurate. Sustainability disclosure submitted to the exchange is within that responsibility. SGX RegCo enforces the Listing Rules and has shown, in its queries on environmental matters to agri-sector issuers, that it will ask issuers directly about the accuracy of their environmental position rather than waiting for a complaint.",
+          "Directors' duties. Greenwashing can found an allegation of breach of directors' duties at common law and under the Companies Act 1967. The duty to exercise reasonable diligence does not distinguish between financial and sustainability disclosure. Where a board has approved a disclosure it had no reasonable basis to believe was accurate, the analysis is the same as it would be for a financial misstatement.",
+          "Misleading conduct in marketing and product claims. Where ESG claims are made in relation to financial products or in promotional material, financial marketing codes and the relevant conduct frameworks apply. This is the route most likely to produce the first Singapore action, because the claims are specific, public and easy to test."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The specific failure mode I see on Singapore boards"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is not that boards approve claims they know to be false. It is that boards approve claims whose basis they have never asked about. The sustainability report arrives as a near-final document, late in the cycle, with a tight filing deadline. The board reviews it for tone and for anything obviously overstated. Nobody asks where the Scope 3 figure came from, what proportion of it is estimated rather than measured, what the estimation methodology is, or what the error range around it might be."
+      },
+      {
+        "type": "paragraph",
+        "text": "Those are the questions that matter, because the answer to the third one is almost always that a substantial share of the figure is modelled from industry averages rather than collected from suppliers. There is nothing improper about that, and at this stage of the regime it is unavoidable. The exposure comes from stating a modelled figure with the same confidence as a measured one, in a document directors are responsible for, without disclosing which is which."
+      },
+      {
+        "type": "heading",
+        "text": "What the board should test before approving the next report"
+      },
+      {
+        "type": "list",
+        "items": [
+          "For each headline environmental figure, ask what proportion is measured, what proportion is estimated, and what methodology produced the estimate. If management cannot answer in the meeting, the board does not have a basis for approving the figure.",
+          "Ask what the report says that would be falsified if the estimate is materially wrong. A figure presented with a stated basis and an acknowledged range is a very different legal position from the same figure presented flat.",
+          "Check the forward-looking statements specifically. Targets and transition commitments are where the gap between aspiration and plan is widest. A target with no costed pathway behind it is the most common greenwashing exposure on a Singapore board, and it is usually approved without challenge because it reads as ambition rather than assertion.",
+          "Review what the company says about ESG in its marketing and product material, not just in the sustainability report. Boards govern the report and rarely look at the claims the business makes commercially, which is where the specific, testable statements tend to live."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "None of this requires the board to become expert in emissions accounting. It requires the board to apply to sustainability disclosure the same discipline it already applies to financial disclosure: ask what the number rests on, insist that uncertainty is disclosed rather than smoothed, and refuse to approve what cannot be explained. The groundwork for that sits in the board's existing role in [SGX mandatory sustainability reporting](/insights/sustainability-reporting-singapore-sgx) and in the data readiness questions raised by [Scope 3 reporting for STI companies](/insights/issb-scope3-sti-companies-singapore-fy2026)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Has there been a greenwashing enforcement action in Singapore?",
+        "answer": "Not a completed public one. In February 2026 the Australian climate group Market Forces filed a complaint with SGX against a Singapore bank over financing enabling industrial coal power generation in Indonesia. As at the time of writing, that complaint and others filed with SGX have not produced a formal public response or enforcement action from the regulators."
+      },
+      {
+        "question": "How does greenwashing create liability for Singapore directors?",
+        "answer": "Through three main routes. Under SGX Mainboard Listing Rule 114, directors and executive officers are responsible for ensuring information submitted to SGX is accurate, which covers sustainability disclosure. Greenwashing can also found an allegation of breach of directors' duties at common law and under the Companies Act 1967. Separately, ESG claims in financial product marketing engage the relevant conduct and marketing frameworks."
+      },
+      {
+        "question": "Why is greenwashing exposure increasing in Singapore?",
+        "answer": "Because the disclosure regime is converting soft commitments into hard quantified assertions faster than assurance is catching up. Scope 3 emissions reporting became mandatory for Straits Times Index constituents from FY2026, with large non-listed companies and external assurance phasing in later. A commitment to reduce emissions carries little legal weight; a stated Scope 3 figure in a filing directors are responsible for is a representation capable of being wrong."
+      },
+      {
+        "question": "What is the most common greenwashing exposure on a Singapore board?",
+        "answer": "A published target or transition commitment with no costed pathway behind it. These are usually approved without challenge because they read as ambition rather than assertion. The second most common is stating a modelled emissions figure with the same confidence as a measured one, without disclosing which parts are estimated and on what methodology."
+      },
+      {
+        "question": "What should a board ask before approving a sustainability report?",
+        "answer": "For each headline environmental figure, what proportion is measured versus estimated, and what methodology produced the estimate. Whether uncertainty is disclosed rather than smoothed. Whether forward-looking targets have a costed pathway. And what the business is claiming about ESG in its marketing and product material, not just in the report, since the specific testable claims usually live there."
+      }
+    ]
+  },
+  {
+    "id": "96",
+    "scheduledDate": "2027-01-12",
+    "queueStatus": "pending",
+    "slug": "operational-resilience-mas-guidelines-insurer-boards",
+    "title": "There Is No MAS Operational Resilience Guideline, and That Is Why Boards Keep Delegating It",
+    "summary": "Boards look for a MAS operational resilience guideline and do not find one, because the requirements sit inside the Business Continuity Management Guidelines and a March 2026 consultation. The judgment at the centre of it cannot be delegated to IT.",
+    "category": "Enterprise Risk",
+    "readingTime": "8 min read",
+    "date": "January 2027",
+    "datePublished": "2027-01-12",
+    "status": "published",
+    "keywords": [
+      "MAS operational resilience guidelines",
+      "operational risk management MAS consultation 2026",
+      "business continuity management Singapore board",
+      "operational resilience insurer board Singapore"
+    ],
+    "relatedSlugs": [
+      "technology-risk-management-guidelines-singapore-insurers",
+      "mas-outsourcing-guidelines-insurer-board-oversight",
+      "data-breach-notification-governance-singapore-insurers"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A director asked me last year where she could read MAS's operational resilience guideline. It is a reasonable question with an awkward answer: there is no document by that name. MAS did not issue a standalone operational resilience guideline. It folded the requirements into its revised Guidelines on Business Continuity Management, and it is now consulting on a separate set of updated Guidelines on Operational Risk Management."
+      },
+      {
+        "type": "paragraph",
+        "text": "That sounds like a filing problem. It is not. The reason boards delegate operational resilience to technology functions is partly that the requirements are not where a director would look for them, and when management presents on the subject it presents from the BCM framework, which reads like an IT and premises document. The governance judgment that sits at the centre of resilience never reaches the board, because nothing in the way the material is organised puts it there."
+      },
+      {
+        "type": "heading",
+        "text": "Where the requirements actually sit"
+      },
+      {
+        "type": "paragraph",
+        "text": "MAS revised its Business Continuity Management Guidelines in 2021 and used that revision to incorporate operational resilience thinking, rather than issuing a parallel regime. The BCM Guidelines place clear obligations on the board or a delegated board committee: to ensure there is an effective framework, that the BCM function is adequately resourced, and that the framework is independently audited. Senior management provides the board with an annual attestation on the institution's state of preparedness, and that attestation is available to MAS on request."
+      },
+      {
+        "type": "paragraph",
+        "text": "Separately, on 6 March 2026, MAS issued a consultation paper on Updated Guidelines on Operational Risk Management. The proposals state that the board holds ultimate responsibility for oversight of the institution's operational risk, with the ability to delegate that oversight to a board-level committee, and call for an operational risk management function that is sufficiently resourced and independent of the business units. The consultation also proposes disclosure obligations for domestic systemically important banks and insurers. Because it remains a consultation, the final form is not settled and boards should not treat the detail as fixed."
+      },
+      {
+        "type": "heading",
+        "text": "The judgment that cannot be delegated"
+      },
+      {
+        "type": "paragraph",
+        "text": "Operational resilience, properly understood, rests on a question that is not technical. For each service the institution provides, how long can that service be unavailable, and how degraded can it be, before the consequence becomes unacceptable? Unacceptable to policyholders, to the market, and to MAS."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is not an IT question. It is a question about customer harm, about regulatory tolerance, and about the institution's obligations, and the only body positioned to answer it is the board. What happens on most boards is that management arrives with recovery time objectives already set, derived from what the current infrastructure can support. The board approves them. The logic has run backwards: capability has defined tolerance, when tolerance should be defining required capability."
+      },
+      {
+        "type": "pullquote",
+        "text": "Recovery time objectives derived from what the systems can currently do are not a statement of the board's risk tolerance. They are a description of the status quo with the board's signature on it."
+      },
+      {
+        "type": "heading",
+        "text": "Four things that distinguish real resilience governance from documentation"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Critical services are defined from the outside in. The test is which services, if disrupted, would cause unacceptable harm to policyholders or the market. Institutions that define critical services from the inside out, by listing systems and ranking them by internal importance, consistently miss services that depend on a third party or on a manual process that nobody classified as a system.",
+          "Disruption tolerances are set before capability is assessed, and the gap is explicit. The board should see, for each critical service, the tolerance it has set, the capability currently demonstrated, and the gap between them with a remediation plan and a date. A board that only ever sees recovery objectives that are being met is not seeing the picture.",
+          "Severe but plausible scenarios are actually severe. The scenarios tested should include the ones management would rather not test: simultaneous loss of a primary site and a key third party, a prolonged outage rather than a brief one, and a scenario where the recovery plan itself partially fails. Testing a scenario the plan is known to handle produces reassurance rather than information.",
+          "Third party and concentration risk is in scope. Most material operational disruption now arrives through a service provider, which puts resilience squarely alongside the obligations in MAS's outsourcing and technology risk frameworks. A board that governs internal recovery capability while treating provider resilience as a procurement matter has governed the smaller half of the problem."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the board should be receiving"
+      },
+      {
+        "type": "paragraph",
+        "text": "A resilience report that would satisfy a supervisor has a specific shape. It lists the critical services. For each, it states the board-set disruption tolerance, the capability demonstrated in the most recent test, and the gap. It names the third parties each critical service depends on, and says what is known about their resilience. It reports what the last severe scenario test found, including what did not work, and tracks remediation items with ages rather than reporting a snapshot."
+      },
+      {
+        "type": "paragraph",
+        "text": "What most boards actually receive is a status summary with a high proportion of green indicators and an annual confirmation that the plan has been tested. The difference between those two documents is the difference between governing resilience and being assured about it. The same distinction runs through the board's obligations under [MAS's technology risk management guidelines](/insights/technology-risk-management-guidelines-singapore-insurers) and its oversight of [material outsourcing arrangements](/insights/mas-outsourcing-guidelines-insurer-board-oversight), and in each case the failure mode is identical: the board receives assurance it has no means to test."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is there a MAS operational resilience guideline?",
+        "answer": "There is no standalone document by that name. MAS incorporated operational resilience requirements into its revised Guidelines on Business Continuity Management rather than issuing a separate regime. In addition, on 6 March 2026 MAS issued a consultation paper on Updated Guidelines on Operational Risk Management, which remains a consultation and is therefore not final."
+      },
+      {
+        "question": "What do the MAS BCM Guidelines require of the board?",
+        "answer": "The board, or a board committee it delegates to, must ensure there is an effective business continuity management framework, that the BCM function is adequately resourced, and that the framework is subject to independent audit. Senior management provides the board with an annual attestation on the institution's state of preparedness, which is available to MAS on request."
+      },
+      {
+        "question": "What does MAS's March 2026 operational risk consultation propose for boards?",
+        "answer": "The proposals state that the board holds ultimate responsibility for oversight of the institution's operational risk, while permitting that oversight to be delegated to a board-level committee. They also call for an operational risk management function that is sufficiently resourced and independent of the business units, and propose disclosure obligations for domestic systemically important banks and insurers. As a consultation, the final requirements are not yet settled."
+      },
+      {
+        "question": "Why is operational resilience not an IT responsibility?",
+        "answer": "Because the question at its centre is not technical. It asks how long a service can be unavailable, and how degraded, before the consequence to policyholders, the market and the regulator becomes unacceptable. That is a judgment about harm and obligation, which only the board is positioned to make. Where management sets recovery objectives from what current infrastructure supports and the board approves them, capability has defined tolerance instead of tolerance defining required capability."
+      },
+      {
+        "question": "What should a board-level operational resilience report contain?",
+        "answer": "A list of critical services; for each, the board-set disruption tolerance, the capability demonstrated in the most recent test, and the gap between them; the third parties each critical service depends on and what is known about their resilience; findings from the last severe but plausible scenario test, including what failed; and remediation items tracked with their ages rather than presented as a snapshot."
+      }
+    ]
   }
 ]
