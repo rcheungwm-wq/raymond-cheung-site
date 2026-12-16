@@ -52,6 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: insight.title,
     description: insight.summary,
     alternates: { canonical: canonicalUrl },
+    ...(insight.canonicalSlug && { robots: { index: false, follow: true } }),
     openGraph: {
       title: insight.title,
       description: insight.summary,
