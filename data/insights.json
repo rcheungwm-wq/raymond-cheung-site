@@ -8263,5 +8263,116 @@
         "answer": "Climate risk training for directors focuses on board oversight duties: understanding physical and transition risk exposure, governing management's climate risk management, discharging obligations under MAS and SGX frameworks, and asking effective challenge questions. Sustainability reporting training focuses on management tasks: how to collect GHG data, prepare a sustainability report under ISSB or GRI standards, and meet SGX disclosure deadlines. Directors benefit from understanding what a sustainability report should contain, but they do not need to know how to prepare one. The two types of training address different roles and different skills."
       }
     ]
+  },
+  {
+    "id": "93",
+    "slug": "insurance-ma-due-diligence-governance-singapore",
+    "title": "What a Singapore Insurance Board Should Diligence in M&A, Not Just What the Bankers Show It",
+    "summary": "The diligence pack a Singapore insurance board receives in an acquisition is built by advisers paid to close the deal. It covers financials and legal exposure well. It rarely covers the four things most likely to destroy value after completion.",
+    "category": "Board Advisory",
+    "readingTime": "8 min read",
+    "date": "December 2026",
+    "datePublished": "2026-12-22",
+    "status": "published",
+    "keywords": [
+      "insurance M&A due diligence Singapore",
+      "MAS approval acquisition insurer Singapore",
+      "insurance board M&A governance",
+      "insurer change of control Singapore"
+    ],
+    "relatedSlugs": [
+      "mas-notice-126-insurance-boards",
+      "reinsurance-governance-singapore",
+      "insurance-capital-singapore-mas"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "I have sat on both sides of insurance transactions in Singapore, and the pattern is consistent. By the time a board is asked to approve an acquisition, it has received a diligence pack running to several hundred pages. The financial diligence is thorough. The legal diligence is thorough. The tax structuring is thorough. And almost none of it addresses the questions that determine whether the deal works three years after completion."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is not because the advisers are negligent. It is because the diligence pack answers the questions the advisers were retained to answer, and those questions are framed around completing the transaction. The board's question is different. The board is asking whether the combined entity will be prudently run, adequately capitalised and governable. Nobody in the deal team is paid to answer that."
+      },
+      {
+        "type": "heading",
+        "text": "What MAS approval actually requires, and why it matters earlier than boards expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Any acquisition of a Singapore-incorporated licensed insurer runs through MAS. Prior approval is required before a person acquires 5 per cent or more of the voting shares, and separately before obtaining effective control, which is generally assessed at the 20 per cent level. Approval is also required for a change in the key executive person, the chairman or a director, and for any reduction in paid-up capital. Every controller must be approved by MAS as fit and proper."
+      },
+      {
+        "type": "paragraph",
+        "text": "The criterion that matters most to a board is the one that sounds the most general. MAS assesses the likely influence of the people involved on whether the insurer will continue to conduct its business prudently. That is not a documentation test. It is a judgment about whether the acquirer will run the business well, and MAS forms it from the acquirer's financial strength, the effect of the transaction on capital adequacy, and the continuity of protection for policyholders."
+      },
+      {
+        "type": "paragraph",
+        "text": "Boards consistently treat the approval as a post-signing workstream. It is not. The conditions MAS attaches to approval can materially change the economics of a transaction, including commitments on capital maintenance, dividend restrictions or governance arrangements. A board that approves a binding offer before it understands the likely shape of those conditions has approved an unknown."
+      },
+      {
+        "type": "heading",
+        "text": "The four things the board should diligence that the pack will not cover"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Reserve adequacy on an independent basis. The target's reserves have been signed off by the target's appointed actuary, reviewed by the target's auditor, and presented by the target's management. All three have institutional reasons to be comfortable. The board needs a view formed by someone with no relationship to the target, working from claims data rather than from the reserving report. Where a board cannot get that, it should treat the reserve position as an assumption rather than a fact, and price it accordingly.",
+          "Reinsurance programme continuity. Most reinsurance treaties contain change-of-control provisions. Some allow the reinsurer to terminate, others to reprice at renewal. A board that has not had the treaty wording reviewed for these clauses does not know whether it is buying a business with its reinsurance protection intact or a business that will be renegotiating its entire programme under duress in the first renewal cycle after completion. This is routinely missed because reinsurance sits between the legal and actuarial workstreams and neither treats it as theirs.",
+          "The conditions attached to MAS approval, in draft. The board should see the likely approval conditions before it commits, not after. Where the transaction depends on capital being released from the target, or on a particular governance structure, and MAS is likely to condition approval on the opposite, the board needs that information while it can still act on it.",
+          "Key person and risk function continuity. Insurance businesses depend on a small number of people who hold the underwriting judgment, the reserving judgment and the regulatory relationships. The board should know, by name, who those people are at the target, which of them are contractually likely to stay, and what the plan is if the appointed actuary or the chief risk officer leaves within twelve months. Given the depth of Singapore's actuarial talent constraints, an assumption that these roles can simply be rehired is not a plan."
+        ]
+      },
+      {
+        "type": "pullquote",
+        "text": "The diligence pack tells the board whether the transaction can be completed. It does not tell the board whether the resulting business can be run. Those are different questions, and only one of them is the board's."
+      },
+      {
+        "type": "heading",
+        "text": "Where integration risk actually sits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Boards tend to think about integration as a systems and headcount exercise. In insurance, the integration risk that matters is the quiet divergence between two risk appetites. The acquirer has an underwriting discipline, a reserving philosophy and a tolerance for volatility. So does the target. If those differ materially and nobody reconciles them explicitly, what happens in practice is that the more aggressive of the two prevails in the business lines where it has the stronger personalities, and the board discovers the combined risk profile two or three reserving cycles later."
+      },
+      {
+        "type": "paragraph",
+        "text": "The mechanism for preventing this is unglamorous. It is a single reconciled risk appetite statement, approved by the board of the combined entity, with explicit decisions where the two previous positions conflicted. If the board cannot point to that document and the decisions inside it, integration has been delegated rather than governed."
+      },
+      {
+        "type": "heading",
+        "text": "The questions to ask before approving the mandate"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not before approving the transaction, which is usually too late to change anything. Before approving the mandate that sets the deal team running. Ask what independent actuarial view the board will receive and who will produce it. Ask who is reviewing the reinsurance treaty wording for change-of-control provisions and when the board will see that analysis. Ask when the board will see the likely MAS approval conditions and what the plan is if they are more restrictive than modelled. Ask who at the target the business cannot afford to lose, and what retention looks like for them."
+      },
+      {
+        "type": "paragraph",
+        "text": "A board that asks these four questions at mandate stage will get better answers than one that asks them at approval stage, because at mandate stage there is still time to produce them. This connects directly to what MAS expects of the board under [MAS Notice 126](/insights/mas-notice-126-insurance-boards), which places the enterprise risk management framework and risk appetite with the board rather than with management. An acquisition is the single largest change a board can make to its risk profile. Treating the diligence pack as sufficient is the clearest evidence that the framework is documentation rather than governance."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an acquisition of a Singapore insurer need MAS approval?",
+        "answer": "Yes. Prior MAS approval is required before acquiring 5 per cent or more of the voting shares of a Singapore-incorporated licensed insurer, and separately before obtaining effective control, generally assessed at the 20 per cent level. Approval is also required for a change in the key executive person, chairman or a director, and for a reduction in paid-up capital. Every controller must be approved by MAS as fit and proper."
+      },
+      {
+        "question": "What does MAS look at when approving a change of control of an insurer?",
+        "answer": "MAS assesses the likely influence of the people involved on whether the insurer will continue to conduct its business prudently. In practice that judgment is informed by the acquirer's financial strength, the effect of the transaction on the insurer's capital adequacy, and the continuity of protection for policyholders. MAS may attach conditions to its approval, which can affect capital maintenance, dividends or governance arrangements."
+      },
+      {
+        "question": "What should an insurance board diligence that financial and legal advisers typically will not?",
+        "answer": "Four areas: reserve adequacy assessed independently of the target's own actuary and auditor; reinsurance treaty change-of-control provisions, which can allow termination or repricing on completion; the likely conditions MAS will attach to its approval, seen in draft before the board commits; and continuity of the small number of key people who hold underwriting, reserving and regulatory relationships at the target."
+      },
+      {
+        "question": "Why do reinsurance change-of-control clauses get missed in insurance M&A?",
+        "answer": "Reinsurance treaty wording sits between the legal and actuarial workstreams, and neither team typically treats it as its own responsibility. The legal team reviews corporate contracts, the actuarial team models the reinsurance economics, and nobody reads the treaties for change-of-control provisions. The board should ask explicitly who is doing that review and when it will see the result."
+      },
+      {
+        "question": "When should an insurance board start asking these questions?",
+        "answer": "At mandate stage, when the deal team is being appointed, not at approval stage. At mandate stage there is still time to commission an independent actuarial view, have treaty wording reviewed and engage with MAS on likely approval conditions. By the time the board is asked to approve a binding offer, most of these answers can no longer be produced in time to change the decision."
+      }
+    ]
   }
 ]
