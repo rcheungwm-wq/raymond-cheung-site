@@ -8374,5 +8374,128 @@
         "answer": "At mandate stage, when the deal team is being appointed, not at approval stage. At mandate stage there is still time to commission an independent actuarial view, have treaty wording reviewed and engage with MAS on likely approval conditions. By the time the board is asked to approve a binding offer, most of these answers can no longer be produced in time to change the decision."
       }
     ]
+  },
+  {
+    "id": "94",
+    "slug": "fit-and-proper-criteria-mas-directors",
+    "title": "What MAS's Fit and Proper Criteria Actually Test For in a Director",
+    "summary": "Most directors treat fit and proper as a background check cleared at appointment. It is a continuing obligation assessed on three limbs, and the limb that catches people is not the one they prepare for.",
+    "category": "Regulation",
+    "readingTime": "7 min read",
+    "date": "December 2026",
+    "datePublished": "2026-12-29",
+    "status": "published",
+    "keywords": [
+      "MAS fit and proper criteria directors",
+      "FSG-G01 Singapore",
+      "fit and proper test Singapore director",
+      "MAS director approval Singapore"
+    ],
+    "relatedSlugs": [
+      "mas-corporate-governance-guidelines-insurers-singapore",
+      "board-risk-committee-singapore",
+      "mas-notice-126-insurance-boards"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "When a director is appointed to a MAS-regulated financial institution in Singapore, somebody in the company secretarial team sends them a form. The director completes it, discloses any regulatory history, signs a declaration and hears nothing further. The reasonable conclusion is that fit and proper is a background check, cleared once at appointment and then finished with."
+      },
+      {
+        "type": "paragraph",
+        "text": "That conclusion is wrong in two ways, and both of them matter. Fit and proper is a continuing standard, not an entry gate. And it is assessed on three limbs, of which the one directors prepare for is the one least likely to cause a problem."
+      },
+      {
+        "type": "heading",
+        "text": "Where the standard comes from"
+      },
+      {
+        "type": "paragraph",
+        "text": "MAS's Guidelines on Fit and Proper Criteria, numbered FSG-G01, set the standard across MAS-regulated activities. The guidelines were most recently revised on 30 May 2025. They apply to each director and the chief executive or equivalent, and the 2025 revision extended the covered population to include material risk personnel, meaning individuals whose decisions can significantly affect the institution's safety and soundness, with the chief risk officer named among the roles in scope."
+      },
+      {
+        "type": "paragraph",
+        "text": "That extension is worth pausing on, because it tells you how MAS thinks about the standard. Fit and proper is not a formality attached to a job title. It attaches to influence. If an individual's judgment can move the institution's risk profile materially, MAS wants that individual assessed, whatever their place on the organisation chart."
+      },
+      {
+        "type": "heading",
+        "text": "The three limbs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Honesty, integrity and reputation. This is the limb directors prepare for. It covers regulatory findings, criminal matters, civil judgments, disciplinary action by a professional body, and conduct bearing on whether the person can be relied upon to act honestly. It is largely disclosure-driven, and for most directors it is clean and stays clean.",
+          "Competence and capability. This is the limb that catches people. It asks whether the individual has the knowledge, skills and experience to carry out the specific role they hold, in the specific institution they hold it in. It is not a question about general seniority. A distinguished career in one sector does not establish competence for a board seat in another.",
+          "Financial soundness. This covers the individual's own financial position, including bankruptcy, judgment debts and arrangements with creditors. It is relevant because personal financial distress is a recognised pressure point for conduct risk."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why competence is the limb that creates exposure"
+      },
+      {
+        "type": "paragraph",
+        "text": "In my experience advising Singapore boards, the honesty limb almost never becomes an issue for an existing director. Problems arise on the competence limb, and they arise in a specific pattern. A board recruits a well-regarded executive from outside financial services for their commercial judgment or their market access. The appointment is sensible on its own terms. What nobody does is ask what that director needs to understand about the regulatory environment in order to discharge the role, and then provide it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The result is a director who is unquestionably capable, and whose competence for this particular role has never been established or developed. If the institution then has a supervisory issue in an area that director was responsible for overseeing, the competence question is asked retrospectively, under conditions where the answer is being reconstructed rather than evidenced."
+      },
+      {
+        "type": "pullquote",
+        "text": "Competence is not a statement about a director's career. It is a statement about the fit between a specific person and a specific role in a specific institution, and it has to be established rather than assumed."
+      },
+      {
+        "type": "heading",
+        "text": "The continuing obligation most boards do not operationalise"
+      },
+      {
+        "type": "paragraph",
+        "text": "Because the assessment happens at appointment, most boards have no process for the fact that it continues. Circumstances change. A director's other commitments expand to the point where their capacity to discharge the role is in question. A regulatory matter arises at another company where they serve. Their personal financial position changes. None of this reaches the board unless somebody has built a mechanism for it to."
+      },
+      {
+        "type": "paragraph",
+        "text": "The mechanism is not complicated: an annual confirmation from each director covering the matters relevant to all three limbs, with an obligation to notify the chairman promptly if anything changes in between. Many Singapore boards already run something like this for conflicts of interest and simply never extended it. Where it does not exist, the board's position is that it assessed fit and proper once, at a point that may be several years in the past, and has no basis for saying anything about the position today."
+      },
+      {
+        "type": "heading",
+        "text": "What a board should actually do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Extend the annual conflicts declaration to cover the three fit and proper limbs, with a between-meetings notification duty to the chairman.",
+          "At appointment, document what this specific role requires the director to understand, and what induction or training will close any gap. This is the evidence that competence was considered rather than assumed.",
+          "Check whether the institution's material risk personnel have been identified following the 2025 revision, and whether the chief risk officer and equivalent roles have been assessed. Many institutions have not revisited this.",
+          "Where a director oversees a technical area, such as capital adequacy, technology risk or reserving, be honest about whether the board collectively has the capability to challenge management on it, or whether it is accepting assurance."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That last point is the one that connects fit and proper to everything else MAS expects of a board. The standard is not asking whether your directors are impressive people. It is asking whether this board, as constituted, can govern this institution. Boards that treat the question as an administrative formality tend to find out the answer at the least convenient moment. The related obligations under [MAS's corporate governance guidelines for insurers](/insights/mas-corporate-governance-guidelines-insurers-singapore) and the risk oversight expectations discussed in [what a board risk committee should look like](/insights/board-risk-committee-singapore) run on the same logic."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are MAS's fit and proper criteria?",
+        "answer": "MAS's Guidelines on Fit and Proper Criteria (FSG-G01) set the standard applied across MAS-regulated activities in Singapore. They assess an individual on three limbs: honesty, integrity and reputation; competence and capability; and financial soundness. They apply to each director and the chief executive or equivalent, and the guidelines were most recently revised on 30 May 2025."
+      },
+      {
+        "question": "Who does the fit and proper standard apply to?",
+        "answer": "Each director and the chief executive or equivalent person of a MAS-regulated institution. The 30 May 2025 revision extended the covered population to include material risk personnel, meaning individuals whose decisions can significantly affect the institution's safety and soundness, with the chief risk officer named among the roles in scope. The standard attaches to influence rather than to job title alone."
+      },
+      {
+        "question": "Is fit and proper a one-time check at appointment?",
+        "answer": "No. It is a continuing standard. Circumstances relevant to all three limbs can change after appointment, including a director's capacity to discharge the role, regulatory matters at other companies they serve, and their personal financial position. Most boards assess the standard once at appointment and have no mechanism to keep it current, which leaves them unable to say anything about the position today."
+      },
+      {
+        "question": "Which fit and proper limb causes the most problems for directors?",
+        "answer": "Competence and capability. The honesty and integrity limb is disclosure-driven and is usually clean. Competence asks whether a specific individual has the knowledge, skills and experience for a specific role in a specific institution, which is not established by a distinguished career elsewhere. Problems typically arise when a board recruits strong commercial judgment from outside financial services and never defines or closes the regulatory knowledge gap."
+      },
+      {
+        "question": "How should a Singapore board keep fit and proper current?",
+        "answer": "Extend the annual conflicts of interest declaration to cover all three limbs, with a duty to notify the chairman promptly of any change between meetings. At appointment, document what the specific role requires the director to understand and what induction will close any gap, which evidences that competence was considered. Also confirm whether material risk personnel have been identified following the 2025 revision."
+      }
+    ]
   }
 ]
